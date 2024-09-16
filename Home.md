@@ -1,4 +1,4 @@
 Welcome to the Wiki,
 
-To see the project charter:
+To see the project charter: [Click Here](Wiki Page Name)
 
